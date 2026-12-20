@@ -1,0 +1,10 @@
+.env*
+node_modules/
+.opencode/skills/latex-paper-polisher/
+.opencode/skills/research-writing-polish/
+opencode.json
+opencode.jsonc
+local/
+*.aux
+*.log
+*.synctex.gz

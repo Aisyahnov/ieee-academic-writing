@@ -1,0 +1,11 @@
+{
+  "mcp": {
+    "servers": {
+      "deepl": {
+        "type": "local",
+        "command": ["npx", "-y", "deepl-mcp-server@1.3.16"],
+        "environment": {"DEEPL_API_KEY": "{env:DEEPL_API_KEY}"}
+      }
+    }
+  }
+}
