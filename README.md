@@ -25,3 +25,9 @@ Atur DEEPL_API_KEY sebagai variabel lingkungan pengguna Windows, lalu buka termi
 ## Publikasi
 
 Periksa git status sebelum commit. Jangan paksa penambahan berkas yang diabaikan. Simpan manuskrip pribadi di luar repo atau di local/.
+
+## Template konferensi IEEE
+
+[Buka folder template](templates/IEEE-conference-template-062824) · [Contoh PDF](templates/IEEE-conference-template-062824/IEEE-conference-template-062824.pdf) · [Panduan Indonesia](templates/IEEE-conference-template-062824/terjemahan/IEEE_conference_template_ID.md) · [IEEEtran HOWTO Indonesia](templates/IEEE-conference-template-062824/terjemahan/IEEEtran_HOWTO_ID.md)
+
+Salin folder template ke local/ sebelum menulis naskah pribadi. Jalankan `pdflatex IEEE-conference-template-062824.tex` dari folder salinan dengan IEEEtran.cls dan fig1.png di samping berkas .tex. Terjemahan adalah bahan bantu. Ikuti panduan konferensi tujuan. IEEEtran.cls dipertahankan tanpa perubahan beserta pemberitahuan LPPL. [Distribusi IEEEtran lengkap](https://ctan.org/pkg/ieeetran).
